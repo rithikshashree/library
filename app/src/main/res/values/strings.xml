@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">libsys</string>
+    <string-array name="category">
+        <item>technology</item>
+        <item>science</item>
+        <item>coding</item>
+        <item>biology</item>
+
+    </string-array>
+</resources>
